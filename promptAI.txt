@@ -1,0 +1,23 @@
+TOOLS AI YANG DIGUNAKAN:
+- ChatGPT (OpenAI)
+
+PROMPT YANG DIGUNAKAN:
+
+Saya memiliki tugas membuat program Java dan Python untuk simulasi teks berjalan 
+seperti berita di televisi menggunakan struktur data Circular Doubly Linked List.
+
+Spesifikasi program:
+
+1. Program menggunakan struktur data Circular Doubly Linked List.
+2. Fitur yang harus ada:
+   - Insert berita (berita baru selalu ditambahkan di akhir).
+   - Hapus berita berdasarkan nomor urut.
+   - Tampilkan berita secara forward (dari depan ke belakang) dengan delay 3 detik antar berita.
+   - Tampilkan berita secara backward (dari belakang ke depan) dengan delay 3 detik antar berita.
+   - Tampilkan berita tertentu berdasarkan nomor urut.
+   - Menu interaktif.
+3. Program dibuat sederhana dan mudah dipahami.
+4. Tidak menggunakan library tambahan selain yang standar.
+5. Sertakan class Node dan class CircularDoublyLinkedList.
+
+Tolong buatkan program lengkap beserta main programnya dalam bahasa Java dan Python.
